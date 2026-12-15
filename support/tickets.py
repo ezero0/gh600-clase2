@@ -14,4 +14,4 @@ class Ticket:
             raise ValueError('Prioridad inválida')
 
     def close(self):
-        self.closed = False  # Defecto intencional para el laboratorio 1
+        self.closed = True
